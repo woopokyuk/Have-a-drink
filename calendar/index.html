@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日历 - DrinkWater</title>
+  <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <button id="prev-month" class="nav-btn">◀</button>
+      <h1 id="month-title">2024年 1月</h1>
+      <button id="next-month" class="nav-btn">▶</button>
+    </header>
+
+    <div class="calendar">
+      <div class="weekdays">
+        <div class="weekday">日</div>
+        <div class="weekday">一</div>
+        <div class="weekday">二</div>
+        <div class="weekday">三</div>
+        <div class="weekday">四</div>
+        <div class="weekday">五</div>
+        <div class="weekday">六</div>
+      </div>
+      <div id="calendar-days" class="calendar-days">
+        <!-- Calendar days will be inserted here -->
+      </div>
+    </div>
+
+    <div id="day-detail" class="day-detail hidden">
+      <h2 id="detail-date">1月1日</h2>
+      <div id="detail-count" class="detail-count">0 次</div>
+      <div id="detail-status" class="detail-status">未达标</div>
+      <div id="detail-records" class="detail-records">
+        <!-- Records will be inserted here -->
+      </div>
+      <button id="close-detail" class="btn-secondary">关闭</button>
+    </div>
+  </div>
+
+  <script src="calendar.js"></script>
+</body>
+</html>

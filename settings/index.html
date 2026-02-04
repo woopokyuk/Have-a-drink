@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>设置 - DrinkWater</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>设置</h1>
+    </header>
+
+    <form class="settings-form" id="settings-form">
+      <div class="form-group">
+        <label for="daily-goal">每日目标</label>
+        <input type="number" id="daily-goal" min="1" max="50" value="8">
+        <span class="unit">次</span>
+      </div>
+
+      <div class="form-group">
+        <label>提醒时间范围</label>
+        <div class="time-range">
+          <div>
+            <label>开始</label>
+            <input type="time" id="reminder-from" value="09:00">
+          </div>
+          <div>
+            <label>结束</label>
+            <input type="time" id="reminder-to" value="21:00">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="reminder-interval">提醒间隔</label>
+        <select id="reminder-interval">
+          <option value="1">1 小时</option>
+          <option value="2">2 小时</option>
+          <option value="3">3 小时</option>
+        </select>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="lunch-break-enabled">
+          启用午休休息时间
+        </label>
+        <div id="lunch-break-times" class="time-range hidden">
+          <div>
+            <label>开始</label>
+            <input type="time" id="lunch-break-start" value="12:00">
+          </div>
+          <div>
+            <label>结束</label>
+            <input type="time" id="lunch-break-end" value="14:00">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" id="btn-save" class="btn-save">保存设置</button>
+      </div>
+    </form>
+
+    <div class="backup-section">
+      <h2>数据备份 & 恢复</h2>
+      <div class="backup-info">
+        <p>定期备份数据，防止意外丢失</p>
+      </div>
+      <div class="backup-actions">
+        <button type="button" id="btn-backup" class="btn-primary">备份数据</button>
+        <button type="button" id="btn-restore" class="btn-secondary">恢复数据</button>
+      </div>
+      <div id="backup-status" class="backup-status hidden"></div>
+      <div id="restore-status" class="restore-status hidden"></div>
+    </div>
+
+    <div class="danger-zone">
+      <h2>危险区域</h2>
+      <p style="color: rgba(255,255,255,0.7); font-size: 13px; margin-bottom: 10px;">以下操作不可恢复</p>
+      <button type="button" id="btn-clear" class="btn-danger">清空所有数据</button>
+    </div>
+
+    <div class="back-link">
+      <a href="#" class="btn-back">← 返回</a>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="settings.js"></script>
+</body>
+</html>

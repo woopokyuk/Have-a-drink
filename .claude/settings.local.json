@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\n初始化 DrinkWater Chrome 插件 PRD\n\n- 产品定位：简洁优雅的喝水提醒插件\n- 核心功能：定时提醒、喝水记录、数据统计、可配置功能\n- 自动备份：零点自动备份到本地，支持恢复（覆盖/合并）\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "WebFetch(domain:cdn.jsdelivr.net)",
+      "Bash(convert:*)",
+      "Bash(python:*)",
+      "Bash(node:*)",
+      "Bash(git commit -m:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DrinkWater</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="onboarding-check" class="hidden">
+    <!-- Will redirect to onboarding if needed -->
+  </div>
+
+  <div id="main-popup">
+    <div class="header">
+      <div class="water-icon">💧</div>
+      <div class="date-display">
+        <span id="current-date">今天</span>
+      </div>
+    </div>
+
+    <div class="progress-section">
+      <div class="progress-info">
+        <div class="count-display">
+          <span id="current-count">0</span>
+          <span class="delimiter">/</span>
+          <span id="daily-goal">8</span>
+        </div>
+        <div class="goal-text">次</div>
+      </div>
+
+      <div class="water-container">
+        <div class="water-level" id="water-level">
+          <div class="ripples"></div>
+        </div>
+      </div>
+
+      <div class="progress-bar-container">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="progress-text">
+          <span id="progress-percent">0</span>%
+        </div>
+      </div>
+    </div>
+
+    <div class="action-buttons">
+      <button id="btn-drink" class="btn-action btn-primary">
+        <span class="icon">💧</span>
+        我喝了
+      </button>
+      <button id="btn-snooze" class="btn-action btn-secondary">
+        <span class="icon">⏰</span>
+        稍后
+      </button>
+    </div>
+
+    <div class="navigation">
+      <button class="nav-btn" data-page="calendar">
+        <span class="nav-icon">📅</span>
+        <span class="nav-label">日历</span>
+      </button>
+      <button class="nav-btn" data-page="statistics">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">统计</span>
+      </button>
+      <button class="nav-btn" data-page="settings">
+        <span class="nav-icon">⚙️</span>
+        <span class="nav-label">设置</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="reminder-badge" class="hidden">
+    <div class="reminder-content">
+      <span class="reminder-icon">🚰</span>
+      <p>该喝水了！</p>
+      <button id="dismiss-reminder">知道了</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

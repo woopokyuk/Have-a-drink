@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>统计 - DrinkWater</title>
+  <link rel="stylesheet" href="statistics.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>饮水统计</h1>
+    </header>
+
+    <div class="date-range-selector">
+      <select id="date-range">
+        <option value="7">最近 7 天</option>
+        <option value="14">最近 14 天</option>
+        <option value="30">最近 30 天</option>
+        <option value="90">最近 3 个月</option>
+      </select>
+    </div>
+
+    <div class="stats-cards">
+      <div class="stats-card">
+        <div class="stats-icon">🔥</div>
+        <div class="stats-value" id="consecutive-days">0</div>
+        <div class="stats-label">连续达标天数</div>
+      </div>
+      <div class="stats-card">
+        <div class="stats-icon">📊</div>
+        <div class="stats-value" id="completion-rate">0%</div>
+        <div class="stats-label">历史完成率</div>
+      </div>
+      <div class="stats-card">
+        <div class="stats-icon">💧</div>
+        <div class="stats-value" id="total-records">0</div>
+        <div class="stats-label">总计记录</div>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="progress-chart"></canvas>
+    </div>
+
+    <div class="back-link">
+      <a href="#" class="btn-back">← 返回</a>
+    </div>
+  </div>
+
+  <script src="statistics.js"></script>
+</body>
+</html>

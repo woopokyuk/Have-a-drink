@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欢迎使用 DrinkWater</title>
+  <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+  <div class="onboarding-container">
+    <div class="step" id="step-1" data-step="1">
+      <div class="water-icon"></div>
+      <h1>欢迎使用 DrinkWater</h1>
+      <p>保持健康的饮水习惯，轻松记录每一次喝水</p>
+      <div class="features">
+        <div class="feature">
+          <span class="feature-icon">⏰</span>
+          <span>定时提醒</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">📊</span>
+          <span>统计追踪</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">💾</span>
+          <span>数据备份</span>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">📅</span>
+          <span>日历记录</span>
+        </div>
+      </div>
+      <button class="btn-primary" data-next="2">开始使用</button>
+    </div>
+
+    <div class="step hidden" id="step-2" data-step="2">
+      <h1>设置每日目标</h1>
+      <p>您希望每天喝多少次水？</p>
+      <div class="goal-selector">
+        <button class="goal-btn" data-value="4">4 次</button>
+        <button class="goal-btn highlighted" data-value="8">8 次</button>
+        <button class="goal-btn" data-value="12">12 次</button>
+        <button class="goal-btn" data-value="16">16 次</button>
+      </div>
+      <div class="custom-goal">
+        <label>
+          <input type="number" id="custom-goal-input" min="1" max="50" value="8">
+          次
+        </label>
+      </div>
+      <div class="navigation">
+        <button class="btn-secondary" data-prev="1">上一步</button>
+        <button class="btn-primary" data-next="3">下一步</button>
+      </div>
+    </div>
+
+    <div class="step hidden" id="step-3" data-step="3">
+      <h1>设置提醒时间</h1>
+      <p>在这些时间内接收喝水提醒</p>
+      <div class="time-range">
+        <div class="time-input">
+          <label>开始时间</label>
+          <input type="time" id="reminder-from" value="09:00">
+        </div>
+        <div class="time-input">
+          <label>结束时间</label>
+          <input type="time" id="reminder-to" value="21:00">
+        </div>
+      </div>
+      <div class="interval-setting">
+        <label>提醒间隔</label>
+        <select id="reminder-interval">
+          <option value="1">1 小时</option>
+          <option value="2">2 小时</option>
+          <option value="3">3 小时</option>
+        </select>
+      </div>
+      <div class="lunch-break">
+        <label>
+          <input type="checkbox" id="lunch-break-enabled" checked>
+          午休休息
+        </label>
+      </div>
+      <div class="lunch-break-times" id="lunch-break-times">
+        <div class="time-input">
+          <label>开始</label>
+          <input type="time" id="lunch-break-start" value="12:00">
+        </div>
+        <div class="time-input">
+          <label>结束</label>
+          <input type="time" id="lunch-break-end" value="14:00">
+        </div>
+      </div>
+      <div class="navigation">
+        <button class="btn-secondary" data-prev="2">上一步</button>
+        <button class="btn-primary" data-next="4">下一步</button>
+      </div>
+    </div>
+
+    <div class="step hidden" id="step-4" data-step="4">
+      <div class="water-icon"></div>
+      <h1>一切就绪！</h1>
+      <p>现在可以开始记录您的饮水情况了</p>
+      <div class="summary">
+        <p>您将每天收到 <span id="summary-goal">8</span> 次喝水提醒</p>
+        <p>提醒时间: <span id="summary-time">09:00 - 21:00</span></p>
+      </div>
+      <button class="btn-primary" data-finish="true">开始喝水</button>
+    </div>
+  </div>
+
+  <script src="onboarding.js"></script>
+</body>
+</html>
